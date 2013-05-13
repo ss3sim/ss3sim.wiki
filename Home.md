@@ -1,3 +1,4 @@
+# Home
 
 # Folder structure
 The basic folder structure will look like this:
