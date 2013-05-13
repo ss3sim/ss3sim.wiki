@@ -18,3 +18,8 @@ There will be a `.r` file in each `paper` folder that contains all calls to the 
 # What the "wrapper" function will do
 The wrapper function will take care of moving operating and estimating models to the correct folders, running the operating model, manipulating data as needed, renaming files as needed, and running the estimation model.
 
+# Recruitment deviations
+The recruitment deviations will be in a `100x100` matrix with the columns representing different simulation runs and the rows representing years 1:100. These will be stored in a `.rda` file in the `R` package. They can then be easily loaded with `data(recdevs)` or we can have them loaded automatically with `lazyload` in the package description. Sean will take care of this.
+
+The recruitment deviations will be generated as `N(0, 1)` and will be scaled by each operating model. Kelli will write a function to find the desired standard deviation and scale the data.
+
