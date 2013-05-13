@@ -17,10 +17,15 @@ There will be a `.r` file in each `paper` folder that contains all calls to the 
 
 # What the "wrapper" function will do
 The wrapper function will take care:
+
 1. moving operating and estimating models to the correct folders
+
 2. running the operating model
+
 3. manipulating data as needed
+
 4. renaming files and file extensions as needed
+
 5. running the estimation model
 
 # Recruitment deviations
