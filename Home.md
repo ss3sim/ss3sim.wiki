@@ -12,6 +12,8 @@ where `paper1` refers to a paper ID (one of XX, XX, XX) and `species1` refers to
 
 It's important we have this absolutely consistent folder naming structure so that future functions that work with the output can easily traverse the folders.
 
+I'd suggest that to make the code user agnostic we assume that the user has set their `R` working directory first and that the `R` working directory is the folder that as the `paper` folders. Otherwise different people won't be able to run the same code without modifying it.
+
 # Documenting how simulations were run
 There will be a `.r` file in each `paper` folder that contains all calls to the wrapper function to run the simulation. It should be theoretically possible (although it would take a long time) to run the whole simulation again by sourcing the `.r` file. In general, the expectation is to call the wrapper function once per scenario. To facilitate distributed computing among multiple people and computers, there may be multiple function calls in the main `.r` folder with each running different simulation runs. In the end, this will mimic the concept of having a plain text control file, but avoid us having to invent a new file format, and error check the input. We'll be able to work directly within the `R` framework. 
 
