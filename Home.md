@@ -12,7 +12,7 @@ where `paper1` refers to a paper ID (one of XX, XX, XX) and `species1` refers to
 
 It's important we have this absolutely consistent folder naming structure so that future functions that work with the output can easily traverse the folders.
 
-I'd suggest that to make the code user agnostic we assume that the user has set their `R` working directory first and that the `R` working directory is the folder that as the `paper` folders. Otherwise different people won't be able to run the same code without modifying it.
+I'd suggest that to make the code user agnostic we assume that the user has set their `R` working directory first and that the `R` working directory is the folder that contains the `paper` folders. Otherwise different people won't be able to run the same code without modifying the absolute paths.
 
 I think we should also decide to use forward slashes in folder references since these are operating system agnostic.
 
