@@ -8,7 +8,7 @@ paper1 -> species1 -> om1-em1-note -> om
                                    -> em
 ```
 
-where `paper1` refers to a paper ID (one of XX, XX, XX) and `species1` refers to the species ID (one of `cod`, `flat`, `sardine`), and `om1-em1-note` refers to a scenario. `om1` refers to the operating model ID (whatever you want to name it), `em1` refers to the estimation model ID (whatever you want to name it), and `note` refers to anything you want to append to the folder name for reference. The operating and estimation model IDs should match their respective folder names. `om` and `em` will always be named the same and will contain the operating and estimation model files. This folder structure will be created with the `create_dirs()` function.
+where `paper1` refers to a paper ID (one of `m`, `retro`, `data`) and `species1` refers to the species ID (one of `cod`, `flat`, `sardine`), and `om1-em1-note` refers to a scenario. `om1` refers to the operating model ID (whatever you want to name it), `em1` refers to the estimation model ID (whatever you want to name it), and `note` refers to anything you want to append to the folder name for reference. The operating and estimation model IDs should match their respective folder names. `om` and `em` will always be named the same and will contain the operating and estimation model files. This folder structure will be created with the `create_dirs()` function.
 
 It's important we have this absolutely consistent folder naming structure so that future functions that work with the output can easily traverse the folders.
 
