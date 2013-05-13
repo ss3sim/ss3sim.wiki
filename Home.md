@@ -16,7 +16,7 @@ There will be a `.r` file in each `paper` folder that contains all calls to the 
 
 
 # What the "wrapper" function will do
-The wrapper function will take care:
+The wrapper function will take care of:
 
 1. moving operating and estimating models to the correct folders
 
