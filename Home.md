@@ -16,7 +16,12 @@ There will be a `.r` file in each `paper` folder that contains all calls to the 
 
 
 # What the "wrapper" function will do
-The wrapper function will take care of moving operating and estimating models to the correct folders, running the operating model, manipulating data as needed, renaming files as needed, and running the estimation model.
+The wrapper function will take care:
+1. moving operating and estimating models to the correct folders
+2. running the operating model
+3. manipulating data as needed
+4. renaming files and file extensions as needed
+5. running the estimation model
 
 # Recruitment deviations
 The recruitment deviations will be in a `100x100` matrix with the columns representing different simulation runs and the rows representing years 1:100. These will be stored in a `.rda` file in the `R` package. They can then be easily loaded with `data(recdevs)` or we can have them loaded automatically with `lazyload` in the package description. Sean will take care of this.
