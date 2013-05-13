@@ -29,6 +29,9 @@ The wrapper function will take care of:
 
 5. running the estimation model
 
+# Generating the operating and estimating models
+The wrapper function will take as input an operating folder and estimating folder. It is therefore the responsibility of the user to have these generated beforehand. We went this route to make the wrapper function as generalizable as possible. We will have examples of how the `R` functions can help generate these folders in a vignette.
+
 # Recruitment deviations
 The recruitment deviations will be in a `100x100` matrix with the columns representing different simulation runs and the rows representing years 1:100. These will be stored in a `.rda` file in the `R` package. They can then be easily loaded with `data(recdevs)` or we can have them loaded automatically with `lazyload` in the package description. Sean will take care of this.
 
