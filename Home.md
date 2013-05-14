@@ -38,7 +38,7 @@ The big advantage to this setup is:
 
 2. it makes it easier for papers to change which scenarios to compare after
 
-3. it avoids necessary nested folder structure
+3. it avoids unnecessary nested folder structure
 
 4. it's easier to distribute the model runs across people and computers
 
