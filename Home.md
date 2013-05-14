@@ -1,17 +1,58 @@
 # Home
 
 # Folder structure
-The basic folder structure will look like this:
+
+## One option
+The basic folder structure could look like this:
 
 ```
 paper1 -> species1 -> om1-em1-note -> om
                                    -> em
 ```
 
-where `paper1` refers to a paper ID (one of `m`, `retro`, `data`) and `species1` refers to the species ID (one of `cod`, `flat`, `sardine`), and `om1-em1-note` refers to a scenario. `om1` refers to the operating model ID (whatever you want to name it), `em1` refers to the estimation model ID (whatever you want to name it), and `note` refers to anything you want to append to the folder name for reference. The operating and estimation model IDs should match their respective folder names. `om` and `em` will always be named the same and will contain the operating and estimation model files. This folder structure will be created with the `create_dirs()` function.
+where `paper1` refers to a paper ID (one of `m`, `retro`, `data`) and `species1` refers to the species ID (one of `cod`, `flat`, `sardine`), and `om1-em1-note` refers to a scenario. `om1` refers to the operating model ID (whatever you want to name it), `em1` refers to the estimation model ID (whatever you want to name it), and `note` refers to anything you want to append to the folder name for reference. The operating and estimation model IDs should match their respective folder names. `om` and `em` will always be named the same and will contain the operating and estimation model files. This folder structure will be created with the `create_dirs()` function. It's important we have this absolutely consistent folder naming structure so that future functions that work with the output can easily traverse the folders.
 
-It's important we have this absolutely consistent folder naming structure so that future functions that work with the output can easily traverse the folders.
+## Another option
+An alternative, perhaps simpler structure would be like this:
+```
+sc1-cod/
+sc1-fla/
+sc1-sar/
+sc2-cod/
+sc2-fla/
+sc2-sar/
+```
 
+The bit before the `-` represents the unique scenario identifier. It could be more descriptive than `sc1`. The bit after represents the species. Within each scenario folder you'd have the 100 replicates and an operating and estimation model for each:
+
+```
+sc1-cod/1/om
+sc1-cod/1/em
+sc1-cod/2/om
+sc1-cod/2/em
+```
+
+The big advantage to this setup is:
+
+1. it makes it easier for multiple papers to share scenarios
+
+2. it makes it easier for papers to change which scenarios to compare after
+
+3. it avoids necessary nested folder structure
+
+4. it's easier to distribute the model runs across people and computers
+
+5. since each folder represents a unique scenario run, it's simple to keep track of progress on model runs in a spreadsheet
+
+Cole suggested we have a spreadsheet with the following columns:
+
+```
+scenario ID, what it means, how the control file was modified, model run
+```
+
+Then, groups can compile a list of scenario IDs they want to extract and compare.
+
+# Working directories and slashes
 I'd suggest that to make the code user agnostic we assume that the user has set their `R` working directory first and that the `R` working directory is the folder that contains the `paper` folders. Otherwise different people won't be able to run the same code without modifying the absolute paths.
 
 I think we should also decide to use forward slashes in folder references since these are operating system agnostic.
