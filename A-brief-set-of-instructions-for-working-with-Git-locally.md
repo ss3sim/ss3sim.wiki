@@ -10,7 +10,7 @@ https://pinboard.in/search/u:seananderson?query=git
 Here's one good one I remember:  
 http://rogerdudler.github.io/git-guide/
 
-To work with GitHub you'll need to do this first:
+To work with GitHub you'll need to do this first:  
 https://help.github.com/articles/generating-ssh-keys
 
 You'll also want to make sure your .gitconfig file matches your GitHub
