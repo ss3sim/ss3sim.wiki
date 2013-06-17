@@ -1,6 +1,6 @@
 If you're working with the package locally, then the `R` package `devtools` is your friend.
 
-[These notes](bit.ly/pkgsrez3) by Hadley Wickham are very useful:  
+[These notes](http://bit.ly/pkgsrez3) by Hadley Wickham are very useful:  
 
 Some functions you may want to use:  
 (These assume you're in the base folder `ss3sim`.)
