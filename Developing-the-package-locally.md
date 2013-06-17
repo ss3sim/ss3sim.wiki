@@ -1,4 +1,4 @@
-If you're working with the package locally, then the `R` package `devtools` is you friend.
+If you're working with the package locally, then the `R` package `devtools` is your friend.
 
 [These notes](bit.ly/pkgsrez3) by Hadley Wickham are very useful:  
 
