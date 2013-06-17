@@ -18,7 +18,7 @@ account:
 https://help.github.com/articles/setting-your-email-in-git
 
 Then clone the link at the top of the main site. For example,  
-```
+```git
 git clone git@github.com:seananderson/ss3sim.git
 ```
 
