@@ -14,7 +14,7 @@ To work with GitHub you'll need to do this first:
 https://help.github.com/articles/generating-ssh-keys
 
 You'll also want to make sure your .gitconfig file matches your GitHub
-account:
+account:  
 https://help.github.com/articles/setting-your-email-in-git
 
 Then clone the link at the top of the main site. For example,  
