@@ -1,5 +1,11 @@
 # Standards for collaborative writing in Markdown
 
+[Markdown](http://daringfireball.net/projects/markdown/) is an easy-to-read and easy-to-write syntax for writing in plain text format. 
+It can be easily converted to a variety of output formats (e.g. `docx`, `.rtf`, `.tex`, `.html`, `.pdf`). For that reason it's often referred to as a swiss army knife for writing.
+
+[Pandoc](http://johnmacfarlane.net/pandoc/) is a more fully-featured version of Markdown and it likely fits our needs the best. It adds features like citations, math, and tables, which are standard in scientific papers.
+
+If you browse the source for this page, you'll see that it's also written in Markdown.
 
 ## Benefits to using Markdown
 
@@ -8,7 +14,7 @@ There are many benefits to working in Markdown. For example:
 1. You can use a non-proprietary plain text format.
 2. The syntax is minimal compared to something like LaTeX. The syntax is designed to be easy to write and easy to read.
 3. A Markdown file can be easily turned into a variety of formats such as `.docx`, `.rtf`, `.tex`, `.html`, `.pdf` all via a one line command.
-4. Because the file is plain text, it works well with version control systems like Git, which makes collaboration easier. 
+4. Git: Because the file is plain text, it works well with version control systems like Git, which makes collaboration easier. 
    Git also means we can use GitHub, which has some great tools for collaboration like the Issues page.
    By using Git, multiple people can edit the same file at the same time and the changes can be merged after.
    If there are merging conflicts, Git provides easy ways to resolve the conflict.
@@ -20,13 +26,7 @@ There are many benefits to working in Markdown. For example:
 <https://github.com/cboettig/ews-review>  
 <https://github.com/weecology/data-sharing-paper>
 
-## Varieties of Markdown
 
-Markdown is plain text and by convention usually uses the file extension `.md` or `.markdown`. 
-I suggest we `.md`.
-
-[Pandoc](http://johnmacfarlane.net/pandoc/) is a more fully featured version of Markdown and it likely fits our needs the best.
-It's what I use to write in. A guide to the basics of plain Markdown is [here](http://daringfireball.net/projects/markdown/syntax).
 
 ## Markdown editors
 
