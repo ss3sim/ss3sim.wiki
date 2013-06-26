@@ -10,6 +10,9 @@ There are many benefits to working in Markdown. For example:
 3. A Markdown file can be easily turned into a variety of formats such as `.docx`, `.rtf`, `.tex`, `.html`, `.pdf` all via a one line command.
 4. Because the file is plain text, it works well with version control systems like Git, which makes collaboration easier. 
    Git also means we can use GitHub, which has some great tools for collaboration like the Issues page.
+   By using Git, multiple people can edit the same file at the same time and the changes can be merged after.
+   If there are merging conflicts, Git provides easy ways to resolve the conflict.
+   Also, by using Git we have an annotated history of all changes to our documents and who contributed what.
 
 ## Some examples of papers written with Markdown and GitHub
 
