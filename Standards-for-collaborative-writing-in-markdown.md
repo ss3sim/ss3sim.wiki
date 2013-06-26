@@ -8,7 +8,14 @@ There are many benefits to working in Markdown. For example:
 1. You can use a non-proprietary plain text format.
 2. The syntax is minimal compared to something like LaTeX. The syntax is designed to be easy to write and easy to read.
 3. A Markdown file can be easily turned into a variety of formats such as `.docx`, `.rtf`, `.tex`, `.html`, `.pdf` all via a one line command.
-4. Because the file is plain text, it works well with version control systems like Git, which makes collaboration easier.
+4. Because the file is plain text, it works well with version control systems like Git, which makes collaboration easier. 
+   Git also means we can use GitHub, which has some great tools for collaboration like the Issues page.
+
+## Some examples of papers written with Markdown and GitHub
+
+<https://github.com/karthikram/smb_git>  
+<https://github.com/cboettig/ews-review>  
+<https://github.com/weecology/data-sharing-paper>
 
 ## Varieties of Markdown
 
@@ -24,7 +31,8 @@ Because Markdown is plain text, you can use any text editor you'd like to edit i
 Most major editors also have Markdown packages available.
 If you're looking for a zen-like Markdown-specific editor on a Mac, [Byword](http://bywordapp.com/), [MultiMarkdown Composer](http://multimarkdown.com/), and [iA Writer](http://www.iawriter.com/mac/) are all great. 
 I usually just use Vim with the [Pandoc extension](https://github.com/vim-pandoc/vim-pandoc).
-Another great Mac application is [Marked.app](http://markedapp.com/), which auto-generates a preview of your document as you work, regardless of what you're using to edit and write text. It's pretty slick.
+Another great Mac application is [Marked.app](http://markedapp.com/), which auto-generates a preview of your document as you work, regardless of what you're using to edit and write text. 
+It's pretty slick.
 
 ## Section headers
 
@@ -53,7 +61,10 @@ Then on the last line of the paper you add
 
     # References
 
-And when you build the document you point to your bibliography and `.csl` file. CSL stands for citation style language. It specifies the layout of the citations and references. For example, to create a PDF that's been passed through LaTeX:
+And when you build the document you point to your bibliography and `.csl` file. 
+CSL stands for citation style language. 
+It specifies the layout of the citations and references. 
+For example, to create a PDF that's been passed through LaTeX:
 
     pandoc --bibliography=my-bib.bib --csl=icesjms.csl my-paper.md -o my-paper.pdf
 
@@ -77,15 +88,23 @@ into this:
 
 when it's formatted.
 
-There are different conventions on wrapping, but to work best with collaboration through Git, I suggest we hard wrap at sentences. For example:
+There are different conventions on wrapping, but to work best with collaboration through Git, I suggest we hard wrap at sentences. 
+For example:
 
     This is one sentence.
     This is another sentence.
 
-This works well because version control systems like Git are inherently line-based. If we didn't use any hard wrapping then a one word change in a paragraph would cause the whole paragraph to be updates. This can create problems if multiple people edit the same paragraph and then commit. It can also make it hard to see what's changed. If we hard-wrapped everything at some character-width the editing one word could re-flow the whole paragraph and create many changes in Git.
+This works well because version control systems like Git are inherently line-based. 
+If we didn't use any hard wrapping then a one word change in a paragraph would cause the whole paragraph to be updates. 
+This can create problems if multiple people edit the same paragraph and then commit. 
+It can also make it hard to see what's changed. 
+If we hard-wrapped everything at some character-width the editing one word could re-flow the whole paragraph and create many changes in Git.
 
 ## Math
 
-You can embed LaTeX math directly. How it gets translated [depends on your output format](http://johnmacfarlane.net/pandoc/README.html#math). Everything should work if your output is PDF through LaTeX. If your output is, say a Word document, then some more complicated math may not translate well. You (we) can always get around that by translating to LaTeX first and then using something like `latex2rtf` to generate a Word document with math embedded as images.
-
+You can embed LaTeX math directly. 
+How it gets translated [depends on your output format](http://johnmacfarlane.net/pandoc/README.html#math). 
+Everything should work if your output is PDF through LaTeX. 
+If your output is, say a Word document, then some more complicated math may not translate well. 
+You (we) can always get around that by translating to LaTeX first and then using something like `latex2rtf` to generate a Word document with math embedded as images.
 
