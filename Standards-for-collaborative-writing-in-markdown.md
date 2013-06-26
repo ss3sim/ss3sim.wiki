@@ -26,13 +26,12 @@ There are many benefits to working in Markdown. For example:
 <https://github.com/cboettig/ews-review>  
 <https://github.com/weecology/data-sharing-paper>
 
-
-
 ## Markdown editors
 
 Because Markdown is plain text, you can use any text editor you'd like to edit it. 
 Most major editors also have Markdown packages available.
 If you're looking for a zen-like Markdown-specific editor on a Mac, [Byword](http://bywordapp.com/), [MultiMarkdown Composer](http://multimarkdown.com/), and [iA Writer](http://www.iawriter.com/mac/) are all great. 
+You can also edit directly on GitHub if you don't want to set up Git on your computer.
 I usually just use Vim with the [Pandoc extension](https://github.com/vim-pandoc/vim-pandoc).
 Another great Mac application is [Marked.app](http://markedapp.com/), which auto-generates a preview of your document as you work, regardless of what you're using to edit and write text. 
 It's pretty slick.
