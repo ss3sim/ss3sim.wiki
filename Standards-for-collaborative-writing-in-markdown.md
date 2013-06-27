@@ -62,7 +62,7 @@ This also does the same thing and which you use is up to you:
     [@smith2008; @doe1999] Combines multiple citations in brackets
     [e.g. @smith2008] Translates to (e.g. Smith et al. 2008)
 
-If you run into something more complicated, then [see these examples][pandoc-citations]().
+If you run into something more complicated, then [see these examples][pandoc-citations].
 
 You also need to keep your references in some standard format. 
 I suggest we use BibTeX.
