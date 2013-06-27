@@ -1,7 +1,7 @@
 # Standards for collaborative writing in Markdown
 
 [Markdown](http://daringfireball.net/projects/markdown/) is an easy-to-read and easy-to-write syntax for writing in plain text format. 
-It can be easily converted to a variety of output formats (e.g. `docx`, `.rtf`, `.tex`, `.html`, `.pdf`). For that reason it's often referred to as a swiss army knife for writing.
+It can be easily converted to a variety of output formats (e.g. `.docx`, `.rtf`, `.tex`, `.html`, `.pdf`). For that reason it's often referred to as a swiss army knife for writing.
 
 [Pandoc](http://johnmacfarlane.net/pandoc/) is a more fully-featured version of Markdown and it likely fits our needs the best. It adds features like citations, math, and tables, which are standard in scientific papers.
 
