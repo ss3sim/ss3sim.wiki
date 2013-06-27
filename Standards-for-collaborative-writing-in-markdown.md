@@ -15,10 +15,10 @@ There are many benefits to working in Markdown. For example:
 2. The syntax is minimal compared to something like LaTeX. The syntax is designed to be easy to write and easy to read.
 3. A Markdown file can be easily turned into a variety of formats such as `.docx`, `.rtf`, `.tex`, `.html`, `.pdf` all via a one line command.
 4. Git: Because the file is plain text, it works well with version control systems like Git, which makes collaboration easier. 
-   Git also means we can use GitHub, which has some great tools for collaboration like the Issues page.
-   By using Git, multiple people can edit the same file at the same time and the changes can be merged after.
-   If there are merging conflicts, Git provides easy ways to resolve the conflict.
-   Also, by using Git we have an annotated history of all changes to our documents and who contributed what.
+Git also means we can use GitHub, which has some great tools for collaboration like the Issues page.
+By using Git, multiple people can edit the same file at the same time and the changes can be merged after.
+If there are merging conflicts, Git provides easy ways to resolve the conflict.
+Also, by using Git we have an annotated history of all changes to our documents and who contributed what.
 
 ## Some examples of papers written with Markdown and GitHub
 
@@ -97,7 +97,7 @@ For example:
     This is another sentence.
 
 This works well because version control systems like Git are inherently line-based. 
-If we didn't use any hard wrapping then a one word change in a paragraph would cause the whole paragraph to be updates. 
+If we didn't use any hard wrapping then a one word change in a paragraph would cause the whole paragraph to be updated. 
 This can create problems if multiple people edit the same paragraph and then commit. 
 It can also make it hard to see what's changed. 
 If we hard-wrapped everything at some character-width the editing one word could re-flow the whole paragraph and create many changes in Git.
