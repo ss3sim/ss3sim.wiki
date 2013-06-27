@@ -42,6 +42,14 @@ It's pretty slick.
     ## This is a sub-heading
     ### This is a sub-sub-heading
 
+This also does the same thing and which you use is up to you:
+
+    This is a heading
+    =================
+
+    This is a subheading
+    --------------------
+
 ## Bold and italic
 
     *some words in italics*
