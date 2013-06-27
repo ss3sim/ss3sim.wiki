@@ -1,9 +1,9 @@
 # Standards for collaborative writing in Markdown
 
-[Markdown](http://daringfireball.net/projects/markdown/) is an easy-to-read and easy-to-write syntax for writing in plain text format. 
+[Markdown][] is an easy-to-read and easy-to-write syntax for writing in plain text format. 
 It can be easily converted to a variety of output formats (e.g. `.docx`, `.rtf`, `.tex`, `.html`, `.pdf`). For that reason it's often referred to as a swiss army knife for writing.
 
-[Pandoc](http://johnmacfarlane.net/pandoc/) is a more fully-featured version of Markdown and it likely fits our needs the best. It adds features like citations, math, and tables, which are standard in scientific papers.
+[Pandoc][] is a more fully-featured version of Markdown and it likely fits our needs the best. It adds features like citations, math, and tables, which are standard in scientific papers.
 
 If you browse the source for this page, you'll see that it's also written in Markdown.
 
@@ -30,10 +30,10 @@ Also, by using Git we have an annotated history of all changes to our documents 
 
 Because Markdown is plain text, you can use any text editor you'd like to edit it. 
 Most major editors also have Markdown packages available.
-If you're looking for a zen-like Markdown-specific editor on a Mac, [Byword](http://bywordapp.com/), [MultiMarkdown Composer](http://multimarkdown.com/), and [iA Writer](http://www.iawriter.com/mac/) are all great. 
+If you're looking for a zen-like Markdown-specific editor on a Mac, [Byword][], [MultiMarkdown Composer][], and [iA Writer][] are all great. 
 You can also edit directly on GitHub if you don't want to set up Git on your computer.
-I usually just use Vim with the [Pandoc extension](https://github.com/vim-pandoc/vim-pandoc).
-Another great Mac application is [Marked.app](http://markedapp.com/), which auto-generates a preview of your document as you work, regardless of what you're using to edit and write text. 
+I usually just use Vim with the [Pandoc extension][vim-pandoc].
+Another great Mac application is [Marked.app][], which auto-generates a preview of your document as you work, regardless of what you're using to edit and write text. 
 It's pretty slick.
 
 ## Section headers
@@ -54,7 +54,7 @@ It's pretty slick.
     [@smith2008; @doe1999] Combines multiple citations in brackets
     [e.g. @smith2008] Translates to (e.g. Smith et al. 2008)
 
-If you run into something more complicated, then [see these examples](http://johnmacfarlane.net/pandoc/README.html#citations).
+If you run into something more complicated, then [see these examples][pandoc-citations]().
 
 You also need to keep your references in some standard format. 
 I suggest we use BibTeX.
@@ -105,8 +105,17 @@ If we hard-wrapped everything at some character-width the editing one word could
 ## Math
 
 You can embed LaTeX math directly. 
-How it gets translated [depends on your output format](http://johnmacfarlane.net/pandoc/README.html#math). 
+How it gets translated [depends on your output format][pandoc-math]. 
 Everything should work if your output is PDF through LaTeX. 
 If your output is, say a Word document, then some more complicated math may not translate well. 
 You (we) can always get around that by translating to LaTeX first and then using something like `latex2rtf` to generate a Word document with math embedded as images.
 
+[Markdown]: http://daringfireball.net/projects/markdown/
+[Pandoc]: http://johnmacfarlane.net/pandoc/
+[MultiMarkdown Composer]: http://multimarkdown.com/
+[iA Writer]: http://www.iawriter.com/mac/
+[Byword]: http://bywordapp.com/
+[vim-pandoc]: https://github.com/vim-pandoc/vim-pandoc
+[Marked.app]: http://markedapp.com/
+[pandoc-citations]: http://johnmacfarlane.net/pandoc/README.html#citations
+[pandoc-math]: http://johnmacfarlane.net/pandoc/README.html#math
