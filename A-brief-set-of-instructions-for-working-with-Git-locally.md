@@ -1,5 +1,3 @@
-# A brief set of instructions for working with Git locally
-
 There are lots of tutorials out there and hard to pick one good one. Here are
 a bunch:  
 http://sixrevisions.com/resources/git-tutorials-beginners/
