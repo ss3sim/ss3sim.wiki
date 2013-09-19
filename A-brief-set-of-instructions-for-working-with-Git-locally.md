@@ -79,13 +79,13 @@ git checkout master
 git merge my-branch
 ```
 
-Fetch upstream:
+Fetch upstream (in a fork):
 ```
 git fetch upstream
 git merge upstream/master
 ```
 
-Push upstream:
+Push upstream (from a fork):
 ```
 git push
 git push upstream
