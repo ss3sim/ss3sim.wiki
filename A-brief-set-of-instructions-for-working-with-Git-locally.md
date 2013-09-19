@@ -61,6 +61,18 @@ And for anything fancy I end up Googling it.
 
 ## Sean's branch and fork cheat sheet
 
+Create and checkout a new branch:
+```
+git branch <branch-name>
+git checkout <branch-name>
+```
+
+or, just:
+
+```
+git checkout -b <branch-name>
+```
+
 Merge in branch to master:
 ```
 git checkout master
