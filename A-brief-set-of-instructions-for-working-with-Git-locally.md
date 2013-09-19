@@ -54,3 +54,39 @@ I use this as my cheat sheet for branching:
 http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging
 
 And for anything fancy I end up Googling it.
+
+## Sean's branch and fork cheat sheet
+
+Merge in branch to master:
+```
+git checkout master
+git merge my-branch
+```
+
+Fetch upstream:
+```
+git fetch upstream
+git merge upstream/master
+```
+
+Push upstream:
+```
+git push
+git push upstream
+```
+
+Fetch and track a new remote branch:
+```
+git checkout --track origin/<branch-name>
+```
+
+Compare branches:
+```
+git diff branch_1..branch_2
+git diff branch_1...branch_2
+```
+
+Delete remote and local branches:
+```
+git push origin --delete <branch-name>
+```
