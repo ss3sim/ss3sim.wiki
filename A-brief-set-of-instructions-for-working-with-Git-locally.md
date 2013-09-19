@@ -30,6 +30,13 @@ If there are any new files then add them:
 git add R/my-new-file.r
 ```
 
+And then commit them locally:
+```
+git commit
+```
+
+Now fill in a commit message that's less than 50 characters stating what you did. [A note about Git commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+
 If I'm committing everything at once, I usually commit with this:
 ```
 git commit -av
@@ -42,8 +49,7 @@ Once you've committed all your changes, push your changes to the server:
 git push
 ```
 
-Oh, and before working you'll want to get in the habit of pulling any
-changes:
+Oh, and before working you'll want to get in the habit of pulling any changes:
 ```
 git pull
 ```
