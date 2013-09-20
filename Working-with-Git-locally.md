@@ -78,7 +78,7 @@ Now edit your branch. When you want to push the branch to the remote repository:
 git push origin <branch-name>
 ```
 
-And if you want to pull in changes from a remote branch, first change to the branch and then run:
+And if you want to pull in changes from a remote branch, first change to the branch (`git checkout <my-branch>`) and then run:
 ```
 git pull
 ```
@@ -87,7 +87,7 @@ If you haven't had that branch locally yet, you can instead run:
 ```
 git checkout --track origin/<branch-name>
 ```
-to fetch and track a new remote branch:
+to fetch and track a new remote branch.
 
 Merge in branch to master:
 ```
