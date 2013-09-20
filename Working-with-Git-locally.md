@@ -1,18 +1,18 @@
 There are lots of tutorials out there and hard to pick one good one. Here are
-a bunch:
+a bunch:\
 http://sixrevisions.com/resources/git-tutorials-beginners/
 
-And here are bookmarks I've found useful about git:
+And here are bookmarks I've found useful about git:\
 https://pinboard.in/search/u:seananderson?query=git
 
-Here's one good one I remember:
+Here's one good one I remember:\
 http://rogerdudler.github.io/git-guide/
 
-To work with GitHub you'll need to do this first:
+To work with GitHub you'll need to do this first:\
 https://help.github.com/articles/generating-ssh-keys
 
 You'll also want to make sure your .gitconfig file matches your GitHub
-account:
+account:\
 https://help.github.com/articles/setting-your-email-in-git
 
 Then clone the link at the top of the main site. For example,
