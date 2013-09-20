@@ -100,6 +100,11 @@ git checkout --track origin/my-branch
 ```
 to fetch and track a new remote branch.
 
+If you want to pull in updates to `master` since your branch was created, run the following while in your branch:
+```
+git rebase master
+```
+
 To merge the branch into `master`:
 ```
 git checkout master
