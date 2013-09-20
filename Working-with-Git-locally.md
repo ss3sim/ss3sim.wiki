@@ -73,6 +73,22 @@ or, just:
 git checkout -b <branch-name>
 ```
 
+Now edit your branch. When you want to push the branch to the remote repository:
+```
+git push origin <branch-name>
+```
+
+And if you want to pull in changes from a remote branch, first change to the branch and then run:
+```
+git pull
+```
+
+If you haven't had that branch locally yet, you can instead run:
+```
+git checkout --track origin/<branch-name>
+```
+to fetch and track a new remote branch:
+
 Merge in branch to master:
 ```
 git checkout master
@@ -91,18 +107,18 @@ git push
 git push upstream
 ```
 
-Fetch and track a new remote branch:
-```
-git checkout --track origin/<branch-name>
-```
-
 Compare branches:
 ```
 git diff branch_1..branch_2
 git diff branch_1...branch_2
 ```
 
-Delete remote and local branches:
+Delete a remote branch:
 ```
 git push origin --delete <branch-name>
+```
+
+If you just want to delete a local branch (or a branch that was only local):
+```
+git branch -d <branch-name>
 ```
