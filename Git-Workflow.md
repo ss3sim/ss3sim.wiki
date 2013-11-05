@@ -25,7 +25,7 @@ When you're ready, push your changes to the server:
 git push origin my-new-feature
 ```
 
-Now, go to the GitHub ss3sim site and click the green button "Compare and pull request".
+Now, go to the [GitHub ss3sim site](https://github.com/seananderson/ss3sim), find your branch, and click the green button "Compare and pull request".
 
 Add a message summarizing your changes, if possible.
 
