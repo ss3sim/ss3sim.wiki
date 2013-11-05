@@ -1,0 +1,44 @@
+First, update your files:
+
+```git
+git checkout master
+git fetch
+git rebase
+```
+
+Now create a branch for your edits:
+
+```git
+git checkout -b my-new-feature
+```
+
+Now edit and commit small incremental changes:
+
+```git
+git add <your files>
+git commit -m "My changes"
+```
+
+```git
+git push origin my-new-feature
+```
+
+Now, go to the GitHub ss3sim site and click the green button "Compare and pull request".
+
+Add a message summarizing your changes, if possible.
+
+Then click the green button "Send pull request".
+
+Now, to get back to the master branch, if you want:
+
+```git
+git checkout master
+```
+
+And to get back to your branch:
+
+```git
+git checkout my-new-feature
+```
+
+You can continue adding, committing, and pushing new changes on your branch before your branch gets merged.
