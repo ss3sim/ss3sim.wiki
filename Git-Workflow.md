@@ -6,7 +6,7 @@ git fetch
 git rebase
 ```
 
-Now create a branch for your edits:
+Now create and checkout a branch for your edits:
 
 ```git
 git checkout -b my-new-feature
