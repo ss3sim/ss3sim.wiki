@@ -1,3 +1,5 @@
+The basic idea is to always work in a branch and push those to the server where they can be merged.
+
 First, update your files:
 
 ```git
