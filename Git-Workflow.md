@@ -19,6 +19,8 @@ git add <your files>
 git commit -m "My changes"
 ```
 
+When you're ready, push your changes to the server:
+
 ```git
 git push origin my-new-feature
 ```
