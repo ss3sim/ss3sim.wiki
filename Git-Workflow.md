@@ -4,7 +4,7 @@ First, update your files:
 
 ```git
 git checkout master
-git fetch
+git fetch origin
 git rebase
 ```
 
