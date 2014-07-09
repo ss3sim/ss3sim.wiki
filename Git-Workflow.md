@@ -1,3 +1,11 @@
+# What goes in a paper repository vs. the ss3sim package?
+
+The guiding principle should be that any sharable functions that are potentially useful for other projects should be in the ss3sim package itself.
+
+Anything specific to a particular project and not something that is likely to be used in a different project in the future should be in a project-specific folder.
+
+Edit paper-specific code in the paper repository. Contribute code to the ss3sim package as necessary. Your paper specific code should load the ss3sim package.
+
 # Editing the package locally with Git and devtools
 
 Assuming you don't have any local changes that you haven't synchronized and you're in the `master` branch, pull the latest changes from the server:
@@ -27,7 +35,7 @@ If you updated any documentation, run:
 devtools::document()
 ```
 
-If you want to do a full install (say to check the vignette or documentation or to make the revised package available through `library(ss3sim)`, run:
+If you want to do a full install (say to check the vignette or documentation or to make the revised package available through `library(ss3sim)`), run:
 
 ```S
 devtools::install()
