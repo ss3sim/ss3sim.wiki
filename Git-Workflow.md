@@ -1,4 +1,4 @@
-# What goes in a paper repository vs. the ss3sim package?
+## What goes in a paper repository vs. the ss3sim package?
 
 The guiding principle should be that any sharable functions that are potentially useful for other projects should be in the ss3sim package itself.
 
@@ -6,7 +6,7 @@ Anything specific to a particular project and not something that is likely to be
 
 Edit paper-specific code in the paper repository. Contribute code to the ss3sim package as necessary. Your paper specific code should load the ss3sim package.
 
-# Editing the package locally with Git and devtools
+## Editing the package locally with Git and devtools
 
 Assuming you don't have any local changes that you haven't synchronized and you're in the `master` branch, pull the latest changes from the server:
 
