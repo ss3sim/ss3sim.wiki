@@ -1,31 +1,62 @@
-The basic idea is to always work in a branch and push those to the server where they can be merged.
+# Editing the package locally with Git and devtools
 
-First, update your files:
+Assuming you don't have any local changes that you haven't synchronized and you're in the `master` branch, pull the latest changes from the server:
 
 ```git
-git checkout master
-git fetch origin
-git rebase
+git pull
 ```
 
-Now create and checkout a branch for your edits:
+The basic idea is to always work in a branch and push those to the server where they can be merged. This avoid conflicts and lets others discuss, edit, and test your changes before integrating them.
+
+Create and checkout a branch for your edits:
 
 ```git
 git checkout -b my-new-feature
 ```
 
-Now edit and commit small incremental changes:
+Edit the functions. To load your edits quickly and test, run:
+
+```S
+devtools::load_all()
+```
+
+
+If you updated any documentation, run:
+
+```S
+devtools::document()
+```
+
+If you want to do a full install (say to check the vignette or documentation or to make the revised package available through `library(ss3sim)`, run:
+
+```S
+devtools::install()
+```
+
+When you're happy with your changes, run: 
+```S
+devtools::check(cran = TRUE)
+```
+
+If things are broken, fix them.
+
+Assuming everything looks good, commit and push your changes to the server:
 
 ```git
 git add <your files>
 git commit -m "My changes"
-```
-
-When you're ready, push your changes to the server:
-
-```git
 git push origin my-new-feature
 ```
+
+If you were working on an existing branch and there's any chance someone else might have pushed changes to the branch you're pushing to while you were editing (you can check on GitHub), then, before you push your changes, run:
+
+```git
+git fetch
+git rebase
+git push origin my-new-feature
+```
+
+This will rewind the code, apply the other person's changes, and then apply yours on top before pushing to the server. This makes for a nice clean commit history.
 
 Now, go to the [GitHub ss3sim site](https://github.com/seananderson/ss3sim), find your branch, and click the green button "Compare and pull request".
 
@@ -46,3 +77,9 @@ git checkout my-new-feature
 ```
 
 You can continue adding, committing, and pushing new changes on your branch before your branch gets merged.
+
+## Reading
+
+The "Package development" section at: <http://adv-r.had.co.nz>
+
+<https://support.rstudio.com/hc/en-us/articles/200486508-Building-Testing-and-Distributing-Packages>
