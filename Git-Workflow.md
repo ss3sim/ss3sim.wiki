@@ -22,12 +22,23 @@ Create and checkout a branch for your edits:
 git checkout -b my-new-feature
 ```
 
-Edit the functions. To load your edits quickly and test, run:
+Now edit the functions. To load your edits quickly and test, run:
 
 ```S
 devtools::load_all()
 ```
 
+Here, and below, I've specified the prefix `devtools::` to be clear where the functions come from. As long as you load the devtools package, you can skip the `devtools::` part. It can be worth throwing this into your `.Rprofile` file so devtools is always available:
+
+```
+if (interactive()) {
+    suppressMessages(require(devtools))
+}
+```
+
+Alternatively, if you work in RStudio, all of these devtools functions are available from the "Build" menu and via keyboard shortcuts. (Also Git is built in.) The built in devtools functions alone can make it worth doing package development work in RStudio. Files should autoupdate, so you can always edit in your editor of choice and document, build, and test in RStudio.
+
+Back to development...
 
 If you updated any documentation, run:
 
