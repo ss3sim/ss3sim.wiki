@@ -6,6 +6,8 @@ Anything specific to a particular project and not something that is likely to be
 
 Edit paper-specific code in the paper repository. Contribute code to the ss3sim package as necessary. Your paper specific code should load the ss3sim package.
 
+![workflow-image](https://github.com/kellijohnson/git-references/raw/8d8893d2f9b11cc37300569a4a47c2804f97d0d8/git/ss3simWorkflow.png)
+
 ## Editing the package locally with Git and devtools
 
 Assuming you don't have any local changes that you haven't synchronized and you're in the `master` branch, pull the latest changes from the server:
