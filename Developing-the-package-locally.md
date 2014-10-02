@@ -10,5 +10,5 @@ library(devtools)
 install() # re-installs the package; you'll want to follow with library(ss3sim)
 load_all() # quickly reloads functions, but this doesn't work well with the package data
 document() # runs Roxygen2 to re-generate the documentation
-dev_help("my_function") # to preview the documentation
+dev_help("my_function") # to preview the documentation; only works in RStudio
 ```
