@@ -1,4 +1,4 @@
-What if you need to use a function from another package? Normally you might attach all the functions from a package with a call to `library()`. This is a bad practice in the context of writing an R package. We shouldn't be attaching other packages in the user's namespace. In the context of writing a package we will instead import that function for our use. The package structure ensures that the user has the package installed.
+What if you need to use a function from another package? Normally you might attach all the functions from a package with a call to `library()`. This is a bad practice in the context of writing an R package. We shouldn't be attaching other packages in the user's environment. In the context of writing a package we will instead import that function for our use. The package structure ensures that the user has the package installed.
 
 For more details, see http://r-pkgs.had.co.nz/namespace.html
 
