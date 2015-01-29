@@ -2,6 +2,8 @@ Use all lower case letters in function and argument names.
 
 Use underscores to separate multiple words.
 
+Use `.R` as a file extension for R files. (Yes there are some older files that use `.r`.)
+
 Strive for short but meaningful function names. 
 
 Try and follow existing function style when making arguments for common concepts (like SS3 input and output files).
