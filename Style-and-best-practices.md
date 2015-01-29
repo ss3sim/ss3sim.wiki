@@ -1,3 +1,5 @@
+In general, for code style consistency, we follow the style guide in [Advanced R](http://adv-r.had.co.nz/Style.html).
+
 Use all lower case letters in function and argument names.
 
 Use underscores to separate multiple words.
