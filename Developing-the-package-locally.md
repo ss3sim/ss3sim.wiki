@@ -10,5 +10,7 @@ library(devtools)
 install() # re-installs the package and reloads it by default
 load_all() # quickly reloads functions simulating a full install (not everything will work)
 document() # runs Roxygen2 to re-generate the documentation
-dev_help("my_function") # to preview the documentation; only works in RStudio
+dev_help("my_function") # to preview the documentation
 ```
+
+If you're using RStudio (and you might want to consider using RStudio even just for when you're doing R package development), there are built in menu items (and keyboard shortcuts!) for all these common devtools functions. RStudio will reload changed files so you can always edit files in some other editor (Vim, Emacs, SublimeText...) and use RStudio as your base for building and testing the package.
