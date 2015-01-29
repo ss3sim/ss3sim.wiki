@@ -12,4 +12,4 @@ Strive for [well formed Git commit messages](http://tbaggery.com/2008/04/19/a-no
 
 Work on anything major in a branch and then make a pull request. Tiny tweaks here and there are fine in the `master` branch if you're sure it won't break anything.
 
-Do a `git fetch` `get rebase` before `git push` to keep a clean commit history.
+Do a `git fetch` `get rebase` before `git push` to keep a clean commit history unless you're sure no one has pushed any commits since your last `git pull`.
