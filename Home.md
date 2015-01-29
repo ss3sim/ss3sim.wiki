@@ -6,8 +6,9 @@ The official bible of R package development is the [CRAN page](http://cran.r-pro
 
 Other wiki pages:
 
-- [Git workflow](Git-Workflow)
-- [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
-- [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
-- [Unit testing](Unit-testing)
 - [Style and best practices](Style-and-best-practices)
+- [Git workflow](Git-Workflow)
+- [Developing the package locally](Developing-the-package-locally)
+- [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
+- [Unit testing](Unit-testing)
+- [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
