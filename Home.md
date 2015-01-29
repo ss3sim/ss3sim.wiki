@@ -4,6 +4,8 @@ The best reference on R package development is Hadley's new book [R Packages](ht
 
 The official bible of R package development is the [CRAN page](http://cran.r-project.org/doc/manuals/r-release/R-exts.html) but this is much less fun to read.
 
+For code style consistency, we follow the style guide in [Advanced R](http://adv-r.had.co.nz/Style.html).
+
 Other wiki pages:
 
 - [Style and best practices](Style-and-best-practices)
