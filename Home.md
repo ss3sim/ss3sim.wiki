@@ -13,5 +13,5 @@ Other wiki pages:
 - [Developing the package locally](Developing-the-package-locally)
 - [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
 - [Unit testing](Unit-testing)
-- [What is Travis CI](What-is-Travis-CI)
+- [What is Travis CI?](What-is-Travis-CI%3F)
 - [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
