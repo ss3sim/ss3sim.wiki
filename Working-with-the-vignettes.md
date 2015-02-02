@@ -9,7 +9,7 @@ To locally install and build vignettes:
 When ss3sim is installed and loaded, vignettes can be read with `browseVignettes("ss3sim")`.
 
 Or, to just build the vignettes (i.e. what you, as a developer would usually use):
-`devtools::devtools::build_vignettes()`
+`devtools::build_vignettes()`
 
 Then look for the `.html` files in `inst/doc` and open them in a browser.
 
