@@ -13,4 +13,6 @@ document() # runs Roxygen2 to re-generate the documentation
 dev_help("my_function") # to preview the documentation
 ```
 
+Do not try to develop and run in parallel at the same time. To run scenarios in parallel you must install from github, i.e., `devtools::install_github("ss3sim/ss3sim")` or from `CRAN`.
+
 If you're using RStudio (and you might want to consider using RStudio even just for when you're doing R package development), there are built in menu items (and keyboard shortcuts!) for all these common devtools functions. RStudio will reload changed files so you can always edit files in some other editor (Vim, Emacs, SublimeText...) and use RStudio as your base for building and testing the package.
