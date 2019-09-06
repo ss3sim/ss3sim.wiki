@@ -1,18 +1,11 @@
-This is the home of the ss3sim wiki. The following pages are for developers or people who want to help with development.
+This is the home of the ss3sim wiki. The following pages are meant to helpful for both users and developers of the ss3sim package. 
 
-The best reference on R package development is Hadley's new book [R Packages](http://r-pkgs.had.co.nz). To develop whiz bang crazy R skills, see Hadley's book [Advanced R](http://adv-r.had.co.nz).
+## ss3sim [developers](Developers)
+The best references on R package development is Hadley's new book [R Packages](http://r-pkgs.had.co.nz) and, for more advanced users, [Advanced R](http://adv-r.had.co.nz). The official bible of R package development is the [CRAN page](http://cran.r-project.org/doc/manuals/r-release/R-exts.html).
 
-The official bible of R package development is the [CRAN page](http://cran.r-project.org/doc/manuals/r-release/R-exts.html) but this is much less fun to read.
+## ss3sim users
 
-For code style consistency, we follow the style guide in [Advanced R](http://adv-r.had.co.nz/Style.html).
+## Manuscripts
+See [here](manuscripts) for a list of manuscripts that use ss3sim as the framework for the simulation analyses.
 
-Other wiki pages:
-
-- [Style and best practices](Style-and-best-practices)
-- [Git workflow](Git-Workflow)
-- [Developing the package locally](Developing-the-package-locally)
-- [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
-- [Unit testing](Unit-testing)
-- [Working with the vignettes](Working-with-the-vignettes)
-- [What is Travis CI?](What-is-Travis-CI%3F)
-- [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
+## Future work
