@@ -1,5 +1,3 @@
-# Manuscripts published using ss3sim
-
 Stewart, I.J., Monnahan, C.C. 2017. Implications of process error in selectivity for approaches to weighting compositional data in fisheries stock assessments. Fisheries Research, 192: 126-134. [10.1016/j.fishres.2016.06.018](http://dx.doi.org/10.1016/j.fishres.2016.06.018) ([code repository](https://github.com/ss3sim/procdata)).
 
 Johnson, K.F., Councill, E., Thorson, J.T., Brooks, E., Methot, R.D., Punt, A.E. 2016. Can autocorrelated recruitment be estimated using integrated assessment models and how does it affect population forecasts? Fisheries Research, 183: 222–232. [10.1016/j.fishres.2016.06.004](http://doi.org/10.1016/j.fishres.2016.06.004) ([code repository](https://github.com/kellijohnson/AR-perf-testing)).
