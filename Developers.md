@@ -3,6 +3,8 @@ Here, you will find a guide to users who wish to aid in the development of ss3si
 ## Coding style
 For code style consistency, we follow the style guide in [Advanced R](http://adv-r.had.co.nz/Style.html).
 
+## [CRAN checklist](cran-checklist)
+
 ## Other pages
 
 - [Style and best practices](Style-and-best-practices)
