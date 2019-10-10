@@ -9,7 +9,9 @@ Here, you will find a guide to users who wish to aid in the development of ss3si
 
 ## Master vs. development branch
 * Master branch is always pushed to CRAN with a new version number
-* DESCRIPTION.md: the development branch contains the line `Remotes: github::r4ss/r4ss` to track the most up-to-date version of r4ss
+* Change the following code:
+  1. DESCRIPTION.md: the development branch contains the line `Remotes: github::r4ss/r4ss` to track the most up-to-date version of r4ss
+  2. .Rbuildignore: the master branch contains the line `^\.inst\.bin$` to remove the executables from the install
 
 ## [CRAN checklist](cran-checklist)
 
