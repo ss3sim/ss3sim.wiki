@@ -25,3 +25,4 @@ Here, you will find a guide to users who wish to aid in the development of ss3si
 - [Working with the vignettes](Working-with-the-vignettes)
 - [Explanation of Travis Continued Integration](Explanation-of-Travis-CI)
 - [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
+- [Rbuildignore syntax explained](Rbuildignore-syntax-explained)
