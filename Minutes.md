@@ -10,7 +10,7 @@ Subject - Type of correspondence - Comma-separated participant list
 
 ## Table of contents
 * [2019-10-04](#2019-10-04)
-* [2019-10-23](2019-10-23)
+* [2019-10-23](#2019-10-23)
 ***
 
 ## Dates
@@ -25,7 +25,7 @@ Need to separate issues (user driven) vs. development notes by using project boa
   * kellijohnson-NOAA decided on using the developer portion of the wiki to store notes because they are easier to read here than in a project board
 * a time line will help keep kellijohnson-NOAA on track and give other developers a clear guide on when things should be completed
 
-### 2019-10-04
+### 2019-10-23
 Testing - In person - iantaylor-NOAA, k-doering-NOAA, kellijohnson-NOAA
 
 Met to discuss an email thread initiated by k-doering-NOAA about Travis-CI and her experience with SSMSE, which led to multiple topics about testing code.
