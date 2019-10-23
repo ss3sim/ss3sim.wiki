@@ -27,6 +27,7 @@ Here, you will find a guide for users who wish to aid in the [development](minut
 - [Developing the package locally](Developing-the-package-locally)
 - [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
 - [Unit testing](Unit-testing)
+- [Travis-CI](https://jef.works/blog/2019/02/17/automate-testing-of-your-R-package/)
 - [Working with the vignettes](Working-with-the-vignettes)
 - [Explanation of Travis Continued Integration](Explanation-of-Travis-CI)
 - [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
