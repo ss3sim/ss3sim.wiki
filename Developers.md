@@ -1,6 +1,6 @@
 Here, you will find a guide for users who wish to aid in the [development](minutes) of ss3sim.
 
-## Coding style
+## [Coding style](Style-and-best-practices)
 * Guides
   * Follow the [tidyverse style guide](https://style.tidyverse.org)
   * References on R package development from Hadley's book [R Packages](http://r-pkgs.had.co.nz)
@@ -11,6 +11,7 @@ Here, you will find a guide for users who wish to aid in the [development](minut
   * Use `[` rather than `subset` because `subset` will lead to unassigned objects, i.e., R will not know where the column vector name in the `subset` call comes from
   * Use `<-` rather than `=` to assign objects
   * Use `seq_len(NROW(x))` or `seq_along(x)` rather than `1:NROW(x)` or `1:length(x)`
+  * [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
 
 ## Master vs. development branch
 * Master branch is always pushed to CRAN with a new version number
@@ -27,11 +28,9 @@ Here, you will find a guide for users who wish to aid in the [development](minut
 
 ## Other pages
 
-- [Style and best practices](Style-and-best-practices)
+- [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
 - [Git workflow](Git-Workflow)
 - [Developing the package locally](Developing-the-package-locally)
-- [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
+- [Rbuildignore syntax explained](Rbuildignore-syntax-explained)
 - [Unit testing](Unit-testing)
 - [Working with the vignettes](Working-with-the-vignettes)
-- [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
-- [Rbuildignore syntax explained](Rbuildignore-syntax-explained)
