@@ -10,6 +10,7 @@ Subject - Type of correspondence - Comma-separated participant list
 
 ## Table of contents
 * [2019-10-04](#2019-10-04)
+* [2019-10-23](2019-10-23)
 ***
 
 ## Dates
@@ -23,3 +24,20 @@ Need to separate issues (user driven) vs. development notes by using project boa
   * kellijohnson-NOAA tried using a project board, but it was a failure
   * kellijohnson-NOAA decided on using the developer portion of the wiki to store notes because they are easier to read here than in a project board
 * a time line will help keep kellijohnson-NOAA on track and give other developers a clear guide on when things should be completed
+
+### 2019-10-04
+Testing - In person - iantaylor-NOAA, k-doering-NOAA, kellijohnson-NOAA
+
+Met to discuss an email thread initiated by k-doering-NOAA about Travis-CI and her experience with SSMSE, which led to multiple topics about testing code.
+#### Testing
+* Tests are a good thing even if it appears that something is working (e.g., k-doering-NOAA wrote new tests for old functions in ss3sim and found bugs that no one knew existed)
+* Don't worry about slowing the package down by writing 'checks' inside of functions
+* Tests are formal tests to see if checks work, where checks are inside of functions
+* No package is perfect but it is good to have goals
+* In theory all packages should have tests
+* ss3sim should have tests that run SS
+#### Package splitting
+* Should r4ss be split into multiple packages; there is a lot to maintain in r4ss and people have a hard time remembering what all of the functions are; more functions should be made without @output
+* What should constitute a package and when should things be split up?
+#### Jenkins
+Testing of things within VLAB will require Jenkins and Travis-CI is only free on publicly available repositories. kellijohnson-noaa talked to Todd Hay, suggested by k-doering-NOAA, and he said that both Will and Sarah know Jenkins and would be happy to help set up Stock Synthesis in this capacity.
