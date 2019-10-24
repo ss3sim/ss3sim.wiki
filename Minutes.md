@@ -36,8 +36,8 @@ Met to discuss an email thread initiated by k-doering-NOAA about Travis-CI and h
 * No package is perfect but it is good to have goals
 * In theory all packages should have tests
 * ss3sim should have tests that run SS
-#### Package splitting
-* Should r4ss be split into multiple packages; there is a lot to maintain in r4ss and people have a hard time remembering what all of the functions are; more functions should be made without @output
+#### Package [uncoupling](https://www.tidyverse.org/articles/2018/10/devtools-2-0-0/#conscious-uncoupling)
+* Should [r4ss](github.com/r4ss/r4ss) be split into multiple packages; there is a lot to maintain in r4ss and people have a hard time remembering what all of the functions are; more functions should be made without @output
 * What should constitute a package and when should things be split up?
 #### Jenkins
 Testing of things within VLAB will require Jenkins and Travis-CI is only free on publicly available repositories. kellijohnson-noaa talked to Todd Hay, suggested by k-doering-NOAA, and he said that both Will and Sarah know Jenkins and would be happy to help set up Stock Synthesis in this capacity.
