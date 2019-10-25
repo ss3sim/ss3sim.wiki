@@ -6,6 +6,7 @@ Here, you will find a guide for users who wish to aid in the [development](minut
   * References on R package development from Hadley's book [R Packages](http://r-pkgs.had.co.nz)
   * [Advanced R](http://adv-r.had.co.nz)
   * [CRAN page](http://cran.r-project.org/doc/manuals/r-release/R-exts.html)
+  * [Semantic versioning](https://semver.org/)
 * Code rules
   * Use `vapply` or `lapply` instead of `sapply` because `sapply` is not consistent in the what class of object it returns (not yet implemented in the package)
   * Use `[` rather than `subset` because `subset` will lead to unassigned objects, i.e., R will not know where the column vector name in the `subset` call comes from
