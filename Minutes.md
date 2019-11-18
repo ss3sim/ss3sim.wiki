@@ -11,6 +11,7 @@ Subject - Type of correspondence - Comma-separated participant list
 ## Table of contents
 * [2019-10-04](#2019-10-04)
 * [2019-10-23](#2019-10-23)
+* [2019-11-18](#2019-11-18)
 ***
 
 ## Dates
@@ -42,3 +43,12 @@ Met to discuss an email thread initiated by k-doering-NOAA about Travis-CI and h
 * What should constitute a package and when should things be split up?
 #### Jenkins
 Testing of things within VLAB will require Jenkins and Travis-CI is only free on publicly available repositories. kellijohnson-noaa talked to Todd Hay, suggested by k-doering-NOAA, and he said that both Will and Sarah know Jenkins and would be happy to help set up Stock Synthesis in this capacity.
+
+### 2019-11-18
+Conditional age at length - Google Chat - kellijohnson-NOAA, k-doering-NOAA
+
+We want to add back capabilities to simulate CAAL data and use CAAL in the EM into ss3sim, but how to do this needs to be considered carefully. There are (at least) 2 problems to consider:
+1. Sampling from expected values from Stock Synthesis is not the technically correct way to do this. The correct way would be to sample from the population, but sampling from the population instead of expected values may be difficult.
+2. Even though they are often treated as such, tows are not completely independent. It would be good to have the capabilities to not treat tows as independent when sampling from the operating model (OM) to add more realism.
+
+Before generating code to add back in CAAL capabilities, we should consider code in the sampling branch, A. Punt's FORTRAN implementation of simulating CAAL data, and the past ss3sim code (using ss 3.24), as well as the issues identified.
