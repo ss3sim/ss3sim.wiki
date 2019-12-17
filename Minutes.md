@@ -12,6 +12,7 @@ Subject - Type of correspondence - Comma-separated participant list
 * [2019-10-04](#2019-10-04)
 * [2019-10-23](#2019-10-23)
 * [2019-11-18](#2019-11-18)
+* [2019-12-17](#2019-12-17)
 ***
 
 ## Dates
@@ -52,3 +53,13 @@ We want to add back capabilities to simulate CAAL data and use CAAL in the EM in
 2. Even though they are often treated as such, tows are not completely independent. It would be good to have the capabilities to not treat tows as independent when sampling from the operating model (OM) to add more realism.
 
 Before generating code to add back in CAAL capabilities, we should consider code in the sampling branch, A. Punt's FORTRAN implementation of simulating CAAL data, and the past ss3sim code (using ss 3.24), as well as the issues identified.
+
+### 2019-12-17
+Conditional age at length, tests and examples, issue [#254](https://github.com/ss3sim/ss3sim/issues/254) - in person - kellijohnson-NOAA, k-doering-NOAA
+
+- Kelli is continuing work on issue #254 and we discovered how to make the forecast.ss file for cod EM years all relative to the end year (use -999 for start year and 0 for end yr) so that the forecast files does not need to be manipulated when the number of years in the EM changes.
+- We discussed how to split up testthat tests and examples (which are all really tests), but didn't come to any conclusions.
+- Kelli mentioned that examples can be wrapped in `\dontshow{}` within examples, which might be useful if we want to include code in the examples for developers only (e.g., adding in expectations?).
+- `devtools::test()` or even `devtools::check()` does not give informative feedback sometimes. However, the argument `filter` in `test()` can be helpfule. For example, for testthat tests in a file named test-ss3simfun.R, you can run `devtools::test(filter = "ss3simfun")` to run just the tests in that script. This may help get more informative feedback when a lot of tests are broken so can be a helpful strategy.
+- Conditional age at length still needs some work, but in general, the philosophy (if using) should be to add in as many expected values as the user can possibly want, get expected values, then only sample from the values that the user specifies in the case files. We also need to change the Lbin_lo and Lbin_hi so that they are the same for both bins. Once we get the code working, there are plenty of potential questions that can be asked, given that conditional age at length does not have clear best practices (although some very useful simulation studies have been done (e.g., [Lee et al. 2019](https://doi.org/10.1016/j.fishres.2019.04.007))
+- also discussed work on `r4ss::SS_readctl()` done in K.D.'s fork. This work should be added into r4ss soon, as it is a significant improvement over what is currently available. Likely, it would enable ss3sim to use `SS_readctl()` instead of relying on `readLines()` and `grep()`, which would be an improvement.
