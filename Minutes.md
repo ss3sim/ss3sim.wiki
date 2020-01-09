@@ -13,6 +13,7 @@ Subject - Type of correspondence - Comma-separated participant list
 * [2019-10-23](#2019-10-23)
 * [2019-11-18](#2019-11-18)
 * [2019-12-17](#2019-12-17)
+* [2020-01-08](#2020-01-08)
 ***
 
 ## Dates
@@ -63,3 +64,16 @@ Conditional age at length, tests and examples, issue [#254](https://github.com/s
 - `devtools::test()` or even `devtools::check()` does not give informative feedback sometimes. However, the argument `filter` in `test()` can be helpfule. For example, for testthat tests in a file named test-ss3simfun.R, you can run `devtools::test(filter = "ss3simfun")` to run just the tests in that script. This may help get more informative feedback when a lot of tests are broken so can be a helpful strategy.
 - Conditional age at length still needs some work, but in general, the philosophy (if using) should be to add in as many expected values as the user can possibly want, get expected values, then only sample from the values that the user specifies in the case files. We also need to change the Lbin_lo and Lbin_hi so that they are the same for both bins. Once we get the code working, there are plenty of potential questions that can be asked, given that conditional age at length does not have clear best practices (although some very useful simulation studies have been done (e.g., [Lee et al. 2019](https://doi.org/10.1016/j.fishres.2019.04.007))
 - also discussed work on `r4ss::SS_readctl()` done in K.D.'s fork. This work should be added into r4ss soon, as it is a significant improvement over what is currently available. Likely, it would enable ss3sim to use `SS_readctl()` instead of relying on `readLines()` and `grep()`, which would be an improvement.
+
+### 2020-01-08
+Conditional age at length - in person - kellijohnson-NOAA, k-doering-NOAA
+* code in CAL branch should be merged into development once k-doering-NOAA checks a few potential issues (number of fish v. number of tows in sample sizes in sample_calcomp, what happens when sample size of fish is less than 1?, check that errors are given for dirichlet MN CAL sampling, if rebinning with CAL requested)
+* Start exploring the question: how does sample size inputs/data weighting affect growth estimation when CAL is used?
+  * Use same OM with CAL, marginal ages, marginal lengths generated. Set seed so each scenario uses the same datasets.
+  * Change input sample sizes in EM to match or mismatch with OM
+  * Change data weighting method in EM 
+  * Look at error in the growth parameter estimation.
+  * Explore other interesting topics that come up, and cap number of scenarios at ~ 15ish. Want to capture the extremes and best case scenarios.
+* Adding multiple species for ss3sim will be considered in Feb. By end of Feb, plan for a new release of ss3sim and r4ss.
+
+
