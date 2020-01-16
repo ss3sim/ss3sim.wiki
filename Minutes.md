@@ -10,6 +10,7 @@ Subject - Type of correspondence - Comma-separated participant list
 
 ## Table of contents
 
+* [2020-01-16](#2020-01-16)
 * [2020-01-08](#2020-01-08)
 * [2019-12-17](#2019-12-17)
 * [2019-11-18](#2019-11-18)
@@ -19,6 +20,12 @@ Subject - Type of correspondence - Comma-separated participant list
 ***
 
 ## Dates
+
+### 2020-01-16
+Conditional age at length - email, call - kellijohnson-NOAA, k-doering-NOAA
+* sample sizes in ss3sim are assumed to be numbers of fish. In a real assessment, the input sample size for marginal age and length comps would be number of tows, because we assume fish within a tow are not independent, but the tows are. In ss3sim, we assume all fish samples are independent (a simplification of reality b/c no spatial structure)
+* In sample_calcomp, we should change to also sampling lengths (independent of the sample_lcomp function). The user would input sample sizes for lengths and for ages, where you need to sample a large number of lengths than ages. We probably then need to combine these with any other lengths sampled, if done - if on the same line, then need to do a weighted average by the sample size. Or, if SS can read multiple lines for the same year and fleet, can just add these as a new line
+
 ### 2020-01-08
 Conditional age at length - in person - kellijohnson-NOAA, k-doering-NOAA
 * code in CAL branch should be merged into development once k-doering-NOAA checks a few potential issues (number of fish v. number of tows in sample sizes in sample_calcomp, what happens when sample size of fish is less than 1?, check that errors are given for dirichlet MN CAL sampling, if rebinning with CAL requested)
