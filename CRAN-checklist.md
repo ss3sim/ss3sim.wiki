@@ -12,7 +12,7 @@ A checklist of important things to do before submitting to CRAN based on thought
   - [ ] NEWS.md: Categorize points into major changes, minor changes, bug fixes
   - [ ] DESCRIPTION: Update Version field (major.minor.patch.dev), Date field, Add new co-authors
   - [ ] cran-comments.md: explain ERRORs, WARNINGs, NOTEs; use `tools::package_dependencies("ss3sim", reverse = TRUE)
-` to find any downstream dependencies; update what builds were done prior to submitting 
+` to find any downstream dependencies; update what builds were done prior to submitting ; use_cran_comments(open = rlang::is_interactive()) to generate an initial file
 * Code
   - [ ] Deprecate old functions and arguments with .Deprecated()
   - [ ] If devtools functions do not, work use: tools::dependsOnPkgs()
