@@ -1,1 +1,0 @@
-* Installation of a specific version of [Stock Synthesis](stock-synthesis-version)
