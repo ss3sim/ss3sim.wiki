@@ -1,6 +1,7 @@
 Here, you will find a guide for users who wish to aid in the [development](minutes) of ss3sim.
 
 ## [Coding style](Style-and-best-practices)
+
 * Guides
   * Follow the [tidyverse style guide](https://style.tidyverse.org)
   * References on R package development from Hadley's book [R Packages](http://r-pkgs.had.co.nz)
@@ -14,24 +15,7 @@ Here, you will find a guide for users who wish to aid in the [development](minut
   * Use `seq_len(NROW(x))` or `seq_along(x)` rather than `1:NROW(x)` or `1:length(x)`
   * [Importing functions from other packages in ss3sim functions](Importing-functions-from-other-packages)
 
-## Master vs. development branch
-* Master branch is always pushed to CRAN with a new version number
-* Change the following code:
-  1. DESCRIPTION.md: the development branch contains the line `Remotes: github::r4ss/r4ss` to track the most up-to-date version of r4ss
-  2. .Rbuildignore: the master branch contains the line `^inst/bin/.*$` to remove the executables from the install
+## Branching
 
-## [CRAN checklist](cran-checklist)
+The `main` branch stores the current version of the code base and features are created in feature branches. Before merging in changes to main, Pull Requests should be opened on a feature branch, which will then be reviewed prior to rebasing and merging into the main branch.
 
-## Travis-CI
-
-- [Explanation of Travis Continued Integration](Explanation-of-Travis-CI)
-- [.yaml](https://jef.works/blog/2019/02/17/automate-testing-of-your-R-package/)
-
-## Other pages
-
-- [Standards for collaborative writing in Markdown](Standards-for-collaborative-writing-in-markdown)
-- [Git workflow](Git-Workflow)
-- [Developing the package locally](Developing-the-package-locally)
-- [Rbuildignore syntax explained](Rbuildignore-syntax-explained)
-- [Unit testing](Unit-testing)
-- [Working with the vignettes](Working-with-the-vignettes)
